@@ -60,7 +60,7 @@ Only the empty spots inside the 3x3 pattern are checked. Blocks outside it play 
 
 ### When the mob appears
 
-The game clears the whole 3x3 pattern when the mob spawns. Small blocks in the empty spots are removed with it: they drop nothing, just like the iron blocks, soul sand and heads of the build. Blocks next to the pattern react to the removal as in vanilla; for example, the top half of tall grass growing out of an empty spot disappears with it.
+The game clears the whole 3x3 pattern when the mob spawns. Small blocks in the empty spots are removed with it: they drop nothing, just like the iron blocks, soul sand and heads of the build. The exception is a small block held up by the build itself, such as a button on an iron block: it can drop as an item, because the game removes the build block by block. Blocks next to the pattern react to the removal as in vanilla; for example, the top half of tall grass growing out of an empty spot disappears with it.
 
 Snow golems are not changed; their build has no empty spots.
 
